@@ -15,6 +15,7 @@ Available for **Windows** and **Android**. Linux (Kali, Arch) is in early testin
 ![Arch](https://img.shields.io/badge/Arch%20Linux-experimental-1793D1?logo=archlinux&logoColor=white)
 ![Languages](https://img.shields.io/badge/languages-EN%20%7C%20RU%20%7C%20TK-green)
 ![Theme](https://img.shields.io/badge/theme-light%20%7C%20dark-lightgrey)
+[![Download](https://img.shields.io/badge/Download-latest%20release-brightgreen?logo=github)](https://github.com/cyrexdxrk/vpngate-client/releases/latest)
 
 
 </div>
@@ -105,13 +106,15 @@ VPN Gate servers are run by **volunteers**. Do not send passwords, banking data 
 Found a bug or have an idea? Message us directly.
 
 <details>
-<summary><h2>🇷🇺</summary>
+<summary><b>🇷🇺 Русский</b></summary>
 
 ## ✨ Что это?
 
 **VPNGate Client** это отдельная программа для компьютера, которая подключает вас к бесплатным серверам добровольцев из официального проекта [VPN Gate](https://www.vpngate.net).
 
 В неё встроен собственный клиент протокола, а работает она через виртуальный адаптер **Wintun**. Одна программа, одно окно, одна кнопка.
+
+Доступно для **Windows** и **Android**. Linux (Kali, Arch) пока в раннем тестировании.
 
 ## 🚀 Возможности
 
