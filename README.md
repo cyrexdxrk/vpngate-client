@@ -161,7 +161,7 @@ VPN Gate servers are run by **volunteers**. Do not send passwords, banking data 
 Found a bug or have an idea? Message us directly.
 
 <details>
-<summary><b>🇷🇺 Русский</b></summary>
+<summary><b>🇷🇺</b></summary>
 
 ## ✨ Что это?
 
