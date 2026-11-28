@@ -56,7 +56,7 @@ All builds are in the **Assets** section of the [latest release](https://github.
 
 ### Windows
 
-1. Download `VPNGate-Client.exe` (or the `.zip`) from **Assets**.
+1. Download `VPNGateClient-win-x64.exe` (or the `.zip`) from **Assets**.
 2. If you downloaded a zip, extract it to any folder.
 3. Run the program **as administrator** (right-click → *Run as administrator*). Creating a virtual network adapter requires it.
 
