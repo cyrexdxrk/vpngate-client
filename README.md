@@ -56,7 +56,7 @@ All builds are in the **Assets** section of the [latest release](https://github.
 
 ### Windows
 
-1. Download `VPNGateClient-win-x64.exe` (or the `.zip`) from **Assets**.
+1. Download `VPNGate-Client.exe` (or the `.zip`) from **Assets**.
 2. If you downloaded a zip, extract it to any folder.
 3. Run the program **as administrator** (right-click → *Run as administrator*). Creating a virtual network adapter requires it.
 
@@ -70,11 +70,37 @@ All builds are in the **Assets** section of the [latest release](https://github.
 
 ### Linux (Kali, Arch): early testing
 
-Linux support is experimental. Kali Linux has been tested only briefly (it connects, but bugs are not ruled out). The Arch package is built but not tested yet.
+Linux support is experimental: the builds have had very little testing so far, so bugs are possible.
 
-<!-- TODO: add run / build instructions for Kali and Arch here -->
+**Kali Linux** (and Debian/Ubuntu), `.deb` package from **Assets**:
 
-Creating a tunnel requires root rights.
+```bash
+cd ~/Downloads
+sudo apt install ./vpngate-client_2.0_amd64.deb
+```
+
+**Arch Linux**, `.pkg.tar.zst` package from **Assets**:
+
+```bash
+cd ~/Downloads
+sudo pacman -Syu
+sudo pacman -U ./vpngate-client-2.0-1-x86_64.pkg.tar.zst
+```
+
+Run the commands from the folder where you downloaded the file. After installation the app appears in the application menu.
+
+**Uninstall:**
+
+```bash
+# Kali / Debian / Ubuntu
+sudo apt remove vpngate-client      # settings are kept
+sudo apt purge vpngate-client       # settings and logs are removed too
+
+# Arch
+sudo pacman -R vpngate-client
+```
+
+> If the app fails to start with `GLIBC_2.xx not found`, your system is too old: the binary is built on a recent `glibc`. Update the system first (`sudo pacman -Syu` on Arch, `sudo apt update && sudo apt full-upgrade` on Kali) and try again.
 
 ## 🧑‍💻 How to use
 
@@ -117,8 +143,7 @@ Creating a tunnel requires root rights.
 
 ## 🙏 Credits
 
-- [VPN Gate](https://www.vpngate.net) (University of Tsukuba): public volunteer server network
-- [SoftEther VPN](https://www.softether.org): protocol
+- [VPN Gate](https://www.vpngate.net): public volunteer server network
 - [Wintun](https://www.wintun.net): virtual network adapter for Windows
 
 ## ⚠️ Disclaimer
@@ -182,11 +207,37 @@ Found a bug or have an idea? Message us directly.
 
 ### Linux (Kali, Arch): раннее тестирование
 
-Поддержка Linux экспериментальная. На Kali Linux проверено только кратко (подключается, но баги не исключены). Пакет для Arch собран, но ещё не тестировался.
+Поддержка Linux экспериментальная: сборки пока почти не тестировались, поэтому возможны баги.
 
-<!-- TODO: добавить инструкции по запуску и сборке для Kali и Arch -->
+**Kali Linux** (и Debian/Ubuntu), пакет `.deb` из **Assets**:
 
-Для создания туннеля нужны права root.
+```bash
+cd ~/Downloads
+sudo apt install ./vpngate-client_2.0_amd64.deb
+```
+
+**Arch Linux**, пакет `.pkg.tar.zst` из **Assets**:
+
+```bash
+cd ~/Downloads
+sudo pacman -Syu
+sudo pacman -U ./vpngate-client-2.0-1-x86_64.pkg.tar.zst
+```
+
+Команды нужно запускать из папки, куда скачан файл. После установки программа появится в меню приложений.
+
+**Удаление:**
+
+```bash
+# Kali / Debian / Ubuntu
+sudo apt remove vpngate-client      # настройки остаются
+sudo apt purge vpngate-client       # настройки и журнал тоже удаляются
+
+# Arch
+sudo pacman -R vpngate-client
+```
+
+> Если программа не запускается с ошибкой `GLIBC_2.xx not found`, система слишком старая: бинарник собран на свежей `glibc`. Сначала обновите систему (`sudo pacman -Syu` на Arch, `sudo apt update && sudo apt full-upgrade` на Kali) и попробуйте снова.
 
 ## 🧑‍💻 Как пользоваться
 
@@ -229,8 +280,7 @@ Found a bug or have an idea? Message us directly.
 
 ## 🙏 Благодарности
 
-- [VPN Gate](https://www.vpngate.net) (Университет Цукубы): публичная сеть серверов добровольцев
-- [SoftEther VPN](https://www.softether.org): протокол
+- [VPN Gate](https://www.vpngate.net): публичная сеть серверов добровольцев
 - [Wintun](https://www.wintun.net): виртуальный сетевой адаптер для Windows
 
 ## ⚠️ Отказ от ответственности
