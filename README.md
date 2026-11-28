@@ -6,7 +6,8 @@
 **A lightweight, free Windows VPN client for the public VPN Gate network.**
 No OpenVPN. No SoftEther Client. Just run it and connect.
 
-![Platform]![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
+
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-stable-3DDC84?logo=android&logoColor=white)
 ![Kali](https://img.shields.io/badge/Kali%20Linux-beta-557C94?logo=kalilinux&logoColor=white)
 ![Arch](https://img.shields.io/badge/Arch%20Linux-experimental-1793D1?logo=archlinux&logoColor=white)
