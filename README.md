@@ -18,13 +18,11 @@ Available for **Windows** and **Android**. Linux (Kali, Arch) is in early testin
 
 </div>
 
-<!-- Screenshots: upload images to a screenshots/ folder and uncomment
 <div align="center">
 
-![Main window](screenshots/main.png)
+<img src="screenshots/1.png" width="30%"> <img src="screenshots/2.png" width="30%"> <img src="screenshots/3.png" width="30%">
 
 </div>
--->
 
 ---
 
