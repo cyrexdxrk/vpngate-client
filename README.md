@@ -54,7 +54,7 @@ All builds are in the **Assets** section of the [latest release](https://github.
 
 ### Windows
 
-1. Download `VPNGate-Client.exe` (or the `.zip`) from **Assets**.
+1. Download `VPNGateClient-win-x64.exe` (or the `.zip`) from **Assets**.
 2. If you downloaded a zip, extract it to any folder.
 3. Run the program **as administrator** (right-click → *Run as administrator*). Creating a virtual network adapter requires it.
 
@@ -82,7 +82,7 @@ sudo apt install ./vpngate-client_2.0_amd64.deb
 ```bash
 cd ~/Downloads
 sudo pacman -Syu
-sudo pacman -U ./vpngate-client-2.0-1-x86_64.pkg.tar.zst
+sudo pacman -U ./vpngate-client-2.0-x86_64.pkg.tar.zst
 ```
 
 Run the commands from the folder where you downloaded the file. After installation the app appears in the application menu.
@@ -191,7 +191,7 @@ Found a bug or have an idea? Message us directly.
 
 ### Windows
 
-1. Скачайте `VPNGate-Client.exe` (или `.zip`) в разделе **Assets**.
+1. Скачайте `VPNGateClient-win-x64.exe` (или `.zip`) в разделе **Assets**.
 2. Если скачали zip, распакуйте его в любую папку.
 3. Запустите программу **от имени администратора** (правой кнопкой мыши → *Запуск от имени администратора*). Для создания виртуального сетевого адаптера это необходимо.
 
@@ -219,7 +219,7 @@ sudo apt install ./vpngate-client_2.0_amd64.deb
 ```bash
 cd ~/Downloads
 sudo pacman -Syu
-sudo pacman -U ./vpngate-client-2.0-1-x86_64.pkg.tar.zst
+sudo pacman -U ./vpngate-client-2.0-x86_64.pkg.tar.zst
 ```
 
 Команды нужно запускать из папки, куда скачан файл. После установки программа появится в меню приложений.
