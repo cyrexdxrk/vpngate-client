@@ -20,7 +20,7 @@ Available for **Windows** and **Android**. Linux (Kali, Arch) is in early testin
 
 <div align="center">
 
-<img src="screenshots/1.png" width="30%"> <img src="screenshots/2.png" width="30%"> <img src="screenshots/3.png" width="30%">
+<img src="screenshots/main.png" width="30%"> <img src="screenshots/servers.png" width="30%"> <img src="screenshots/dark.png" width="30%">
 
 </div>
 
