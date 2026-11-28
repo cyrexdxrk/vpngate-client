@@ -1,4 +1,3 @@
-# vpngate-client
 <div align="center">
 
 # 🌐 VPNGate Client
@@ -8,32 +7,39 @@ No OpenVPN. Just run it and connect.
 
 Available for **Windows** and **Android**. Linux (Kali, Arch) is in early testing.
 
-
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-stable-3DDC84?logo=android&logoColor=white)
 ![Kali](https://img.shields.io/badge/Kali%20Linux-beta-557C94?logo=kalilinux&logoColor=white)
 ![Arch](https://img.shields.io/badge/Arch%20Linux-experimental-1793D1?logo=archlinux&logoColor=white)
 ![Languages](https://img.shields.io/badge/languages-EN%20%7C%20RU%20%7C%20TK-green)
 ![Theme](https://img.shields.io/badge/theme-light%20%7C%20dark-lightgrey)
+
 [![Download](https://img.shields.io/badge/Download-latest%20release-brightgreen?logo=github)](https://github.com/cyrexdxrk/vpngate-client/releases/latest)
 
+</div>
+
+<!-- Screenshots: upload images to a screenshots/ folder and uncomment
+<div align="center">
+
+![Main window](screenshots/main.png)
 
 </div>
+-->
 
 ---
 
 ## ✨ What is it?
 
-**VPNGate Client** is a standalone desktop app that connects you to free volunteer-run servers from the official [VPN Gate](https://www.vpngate.net) project.
+**VPNGate Client** is a standalone app that connects you to free volunteer-run servers from the official [VPN Gate](https://www.vpngate.net) project.
 
-It has its own built-in protocol client and uses the **Wintun** virtual adapter. One program, one window, one button.
+It has its own built-in protocol client. On Windows it uses the **Wintun** virtual adapter. One program, one window, one button.
 
 ## 🚀 Features
 
 - 🔘 **One-click connect**: big power button, live status and speed.
 - 🤖 **Auto mode**: tries servers that work on your network and stays on the first healthy one.
 - 📋 **Server list from VPN Gate**: grouped by country, with ping for every server.
-- 🧭 **Two tunnel modes**
+- 🧭 **Two tunnel modes** (Windows)
   - **All traffic**: everything goes through the VPN.
   - **Selected apps only**: only the programs you pick use the VPN; you can also exclude apps so they bypass it.
 - ⚡ **UDP or TCP transport**: switch protocols if your network blocks one of them.
@@ -46,11 +52,29 @@ It has its own built-in protocol client and uses the **Wintun** virtual adapter.
 
 ## 📥 Installation
 
-1. Download `[VPNGate-Client.exe / VPNGate-Client.zip]` from the **Assets** section below.
+All builds are in the **Assets** section of the [latest release](https://github.com/cyrexdxrk/vpngate-client/releases/latest).
+
+### Windows
+
+1. Download `VPNGate-Client.exe` (or the `.zip`) from **Assets**.
 2. If you downloaded a zip, extract it to any folder.
 3. Run the program **as administrator** (right-click → *Run as administrator*). Creating a virtual network adapter requires it.
 
 > No installer, no dependencies. To uninstall, just delete the folder.
+
+### Android
+
+1. Download the `.apk` from **Assets**.
+2. If asked, allow installation from unknown sources.
+3. On the first connection, accept the system VPN permission prompt.
+
+### Linux (Kali, Arch): early testing
+
+Linux support is experimental. Kali Linux has been tested only briefly (it connects, but bugs are not ruled out). The Arch package is built but not tested yet.
+
+<!-- TODO: add run / build instructions for Kali and Arch here -->
+
+Creating a tunnel requires root rights.
 
 ## 🧑‍💻 How to use
 
@@ -77,7 +101,7 @@ It has its own built-in protocol client and uses the **Wintun** virtual adapter.
 | ⬆️ | Export servers to a file |
 | 🗑 | Delete all servers |
 
-### Tunnel mode: selected apps
+### Tunnel mode: selected apps (Windows)
 
 1. Click the **tunnel icon** to open *Settings → Tunnel*.
 2. Switch to **Selected apps**.
@@ -88,8 +112,14 @@ It has its own built-in protocol client and uses the **Wintun** virtual adapter.
 
 - **Cannot connect / slow connection?** Try another server, or switch transport between **UDP** and **TCP** in *Settings*.
 - **Pages hang or load partially?** Set MTU to `1300` or `1200` in *Settings → MTU*.
-- **Nothing happens on launch?** Make sure the app is running as administrator and check the log panel.
-- **Antivirus warning?** The app is packaged with PyInstaller and creates a network adapter, which some antivirus programs flag by mistake (false positive). You can check the file on [VirusTotal](https://www.virustotal.com).
+- **Nothing happens on launch (Windows)?** Make sure the app is running as administrator and check the log panel.
+- **Antivirus warning?** The Windows build is packaged with PyInstaller and creates a network adapter, which some antivirus programs flag by mistake (false positive). You can check the file on [VirusTotal](https://www.virustotal.com).
+
+## 🙏 Credits
+
+- [VPN Gate](https://www.vpngate.net) (University of Tsukuba): public volunteer server network
+- [SoftEther VPN](https://www.softether.org): protocol
+- [Wintun](https://www.wintun.net): virtual network adapter for Windows
 
 ## ⚠️ Disclaimer
 
@@ -110,9 +140,9 @@ Found a bug or have an idea? Message us directly.
 
 ## ✨ Что это?
 
-**VPNGate Client** это отдельная программа для компьютера, которая подключает вас к бесплатным серверам добровольцев из официального проекта [VPN Gate](https://www.vpngate.net).
+**VPNGate Client** это отдельная программа, которая подключает вас к бесплатным серверам добровольцев из официального проекта [VPN Gate](https://www.vpngate.net).
 
-В неё встроен собственный клиент протокола, а работает она через виртуальный адаптер **Wintun**. Одна программа, одно окно, одна кнопка.
+В неё встроен собственный клиент протокола. На Windows она работает через виртуальный адаптер **Wintun**. Одна программа, одно окно, одна кнопка.
 
 Доступно для **Windows** и **Android**. Linux (Kali, Arch) пока в раннем тестировании.
 
@@ -121,7 +151,7 @@ Found a bug or have an idea? Message us directly.
 - 🔘 **Подключение в один клик**: большая кнопка питания, статус и скорость в реальном времени.
 - 🤖 **Режим Auto**: пробует серверы, которые работают в вашей сети, и остаётся на первом рабочем.
 - 📋 **Список серверов VPN Gate**: сгруппирован по странам, у каждого сервера виден пинг.
-- 🧭 **Два режима туннеля**
+- 🧭 **Два режима туннеля** (Windows)
   - **Весь трафик**: всё идёт через VPN.
   - **Выбранные приложения**: через VPN работают только программы, которые вы укажете. Можно также исключить приложения, чтобы они шли мимо VPN.
 - ⚡ **Транспорт UDP или TCP**: переключайтесь, если ваша сеть блокирует один из них.
@@ -134,11 +164,29 @@ Found a bug or have an idea? Message us directly.
 
 ## 📥 Установка
 
-1. Скачайте `[VPNGate-Client.exe / VPNGate-Client.zip]` в разделе **Assets** ниже.
+Все сборки лежат в разделе **Assets** на странице [последнего релиза](https://github.com/cyrexdxrk/vpngate-client/releases/latest).
+
+### Windows
+
+1. Скачайте `VPNGate-Client.exe` (или `.zip`) в разделе **Assets**.
 2. Если скачали zip, распакуйте его в любую папку.
 3. Запустите программу **от имени администратора** (правой кнопкой мыши → *Запуск от имени администратора*). Для создания виртуального сетевого адаптера это необходимо.
 
 > Установщик не нужен, зависимости тоже. Чтобы удалить программу, просто удалите папку.
+
+### Android
+
+1. Скачайте `.apk` в разделе **Assets**.
+2. Если система попросит, разрешите установку из неизвестных источников.
+3. При первом подключении примите системный запрос на создание VPN-подключения.
+
+### Linux (Kali, Arch): раннее тестирование
+
+Поддержка Linux экспериментальная. На Kali Linux проверено только кратко (подключается, но баги не исключены). Пакет для Arch собран, но ещё не тестировался.
+
+<!-- TODO: добавить инструкции по запуску и сборке для Kali и Arch -->
+
+Для создания туннеля нужны права root.
 
 ## 🧑‍💻 Как пользоваться
 
@@ -165,7 +213,7 @@ Found a bug or have an idea? Message us directly.
 | ⬆️ | Экспортировать серверы в файл |
 | 🗑 | Удалить все серверы |
 
-### Режим туннеля: выбранные приложения
+### Режим туннеля: выбранные приложения (Windows)
 
 1. Нажмите **значок туннеля**, откроются *Настройки → Туннель*.
 2. Переключитесь на **Выбранные приложения**.
@@ -176,13 +224,18 @@ Found a bug or have an idea? Message us directly.
 
 - **Не подключается или медленно?** Попробуйте другой сервер или переключите транспорт между **UDP** и **TCP** в *Настройках*.
 - **Страницы зависают или грузятся не полностью?** Поставьте MTU `1300` или `1200` в *Настройки → MTU*.
-- **При запуске ничего не происходит?** Убедитесь, что программа запущена от имени администратора, и загляните в журнал.
-- **Антивирус ругается?** Программа собрана через PyInstaller и создаёт сетевой адаптер, из-за чего некоторые антивирусы срабатывают ошибочно (ложное срабатывание). Файл можно проверить на [VirusTotal](https://www.virustotal.com).
+- **При запуске ничего не происходит (Windows)?** Убедитесь, что программа запущена от имени администратора, и загляните в журнал.
+- **Антивирус ругается?** Windows-версия собрана через PyInstaller и создаёт сетевой адаптер, из-за чего некоторые антивирусы срабатывают ошибочно (ложное срабатывание). Файл можно проверить на [VirusTotal](https://www.virustotal.com).
+
+## 🙏 Благодарности
+
+- [VPN Gate](https://www.vpngate.net) (Университет Цукубы): публичная сеть серверов добровольцев
+- [SoftEther VPN](https://www.softether.org): протокол
+- [Wintun](https://www.wintun.net): виртуальный сетевой адаптер для Windows
 
 ## ⚠️ Отказ от ответственности
 
 Серверы VPN Gate содержат **добровольцы**. Не передавайте пароли, банковские данные и другую важную информацию через серверы, которым не доверяете, и пользуйтесь VPN в соответствии с законами вашей страны. Это любительский проект, который распространяется **«как есть»**, без каких-либо гарантий.
-
 
 ## 👤 Авторы
 
@@ -193,7 +246,6 @@ Found a bug or have an idea? Message us directly.
 - Telegram: [@Voxicurse](https://t.me/Voxicurse)
 
 Нашли ошибку или есть идея? Напишите нам.
-
 
 </details>
 
